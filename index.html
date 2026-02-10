@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANU GRAPHIC | Creative Design Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SANU <span class="highlight">GRAPHIC</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="uploadBtn" class="btn-primary"><i class="fas fa-cloud-upload-alt"></i> Add Design</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-text">Creative. <br> Unique. <br> <span class="red-glow">Superior.</span></h1>
+            <p class="subtitle animate-fade">Professional Graphic Design Services</p>
+            <a href="#gallery" class="btn-secondary">View Work</a>
+        </div>
+        <div class="hero-bg-overlay"></div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-header">
+            <h2>My Masterpieces</h2>
+            <p>A collection of my best creative works.</p>
+        </div>
+        
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Items will be injected here by JS -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2>Let's Work Together</h2>
+            <p>Bringing your ideas to life with passion.</p>
+            
+            <div class="contact-details">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Call Me</h3>
+                    <p>+94 7X XXX XXXX</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>contact@sanugraphic.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>+94 7X XXX XXXX</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 SANU GRAPHIC. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Upload Modal -->
+    <div id="uploadModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Upload New Design</h2>
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label for="designTitle">Project Title</label>
+                    <input type="text" id="designTitle" placeholder="e.g., Business Card Design" required>
+                </div>
+                <div class="form-group">
+                    <label for="designImage">Select Image</label>
+                    <input type="file" id="designImage" accept="image/*" required>
+                    <div class="image-preview" id="imagePreview">
+                        <span>No image selected</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit">Upload to Gallery</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
